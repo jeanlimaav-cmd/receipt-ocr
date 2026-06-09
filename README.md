@@ -304,11 +304,3 @@ toggleLang() {
   // ... (rotation logic remains same)
 }
 ```
-
----
-
-## 🎨 Technology Stack
-- **Frontend:** Angular, PrimeNG
-- **Backend:** NestJS, BullMQ (for background job processing)
-- **Database:** SQLite (via TypeORM)
-- **Cache:** Redis (required for BullMQ)
